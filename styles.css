@@ -117,6 +117,16 @@ input[type="text"], input[type="date"], select {
     outline: none;
 }
 
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
 /* Fix option text color for select dropdown */
 option {
     background-color: var(--bg-color);
