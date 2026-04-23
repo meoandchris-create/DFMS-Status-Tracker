@@ -14,6 +14,7 @@
     --status-oconus: #f59e0b;       /* Amber */
     --status-pass: #8b5cf6;         /* Violet */
     --status-tdy: #ec4899;          /* Pink */
+    --status-diff-location: #0ea5e9;/* Sky Blue */
     --status-weekend: #64748b;      /* Slate */
 }
 
@@ -159,6 +160,33 @@ input:focus, select:focus {
     transform: translateY(2px);
 }
 
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+.cancel-btn {
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--panel-border);
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.delete-btn {
+    background: var(--status-leave);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.cancel-btn:hover { background: rgba(255,255,255,0.1); }
+.delete-btn:hover { background: #dc2626; }
+
 /* Legend */
 .legend {
     margin-top: auto;
@@ -292,6 +320,22 @@ input:focus, select:focus {
 
 .day-cell.today {
     border-color: var(--accent-color);
+}
+
+/* Calendar Selection Highlights */
+.selection-in-between {
+    background: rgba(99, 102, 241, 0.2) !important;
+}
+.selection-start {
+    background: rgba(99, 102, 241, 0.4) !important;
+    border-left: 2px solid var(--accent-color) !important;
+}
+.selection-end {
+    background: rgba(99, 102, 241, 0.4) !important;
+    border-right: 2px solid var(--accent-color) !important;
+}
+.selection-start.selection-end {
+    border: 2px solid var(--accent-color) !important;
 }
 
 .day-number {
